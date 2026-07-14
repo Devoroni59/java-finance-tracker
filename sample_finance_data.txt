@@ -1,0 +1,4 @@
+ACCOUNT|1001|Checking
+TRANSACTION|Paycheck|1000.0|1-1-2026|income
+TRANSACTION|rent|100.0|1-2-2026|expense
+ACCOUNT|1002|Savings
